@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Orders | MealKit</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="navbar-logo">
+        <span class="logo-emoji">🍱</span>
+        <span class="logo-text">MealKit</span>
+      </div>
+      <ul class="navbar-menu">
+        <li><a href="/" class="nav-link">Home</a></li>
+        <li><a href="/#meals" class="nav-link">Meals</a></li>
+        <li><a href="/cart" class="nav-link">Cart <span class="cart-count">0</span></a></li>
+        <li><a href="/orders" class="nav-link active">Orders</a></li>
+        <li><a href="#" id="authBtn" class="nav-link auth-btn">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Orders Section -->
+  <section class="orders-section">
+    <div class="container">
+      <h1 class="page-title">My Orders</h1>
+
+      <div id="ordersContainer">
+        <!-- Orders will be loaded here -->
+      </div>
+
+      <div id="noOrders" class="no-orders" style="display: none;">
+        <div class="no-orders-content">
+          <span class="empty-icon">📦</span>
+          <h2>No orders yet</h2>
+          <p>Start your meal kit journey today!</p>
+          <a href="/#meals" class="cta-button">Browse Meals</a>
+        </div>
+      </div>
+
+      <div id="notLoggedIn" class="not-logged-in" style="display: none;">
+        <div class="not-logged-in-content">
+          <span class="empty-icon">🔐</span>
+          <h2>Please log in to view your orders</h2>
+          <p>Sign up or log in to see your order history</p>
+          <button class="cta-button" onclick="openAuthModal()">Login / Sign Up</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>&copy; 2024 MealKit. All rights reserved. | Made with ❤️</p>
+    </div>
+  </footer>
+
+  <script src="/js/orders.js"></script>
+</body>
+</html>

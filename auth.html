@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login & Sign Up | MealKit</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="navbar-logo">
+        <span class="logo-emoji">🍱</span>
+        <span class="logo-text">MealKit</span>
+      </div>
+      <ul class="navbar-menu">
+        <li><a href="/" class="nav-link">Home</a></li>
+        <li><a href="/#meals" class="nav-link">Meals</a></li>
+        <li><a href="/cart" class="nav-link">Cart <span class="cart-count">0</span></a></li>
+        <li><a href="/orders" class="nav-link">Orders</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Auth Section -->
+  <section class="auth-section">
+    <div class="auth-container">
+      <div class="auth-card">
+        <!-- Login Form -->
+        <div id="loginForm" class="form-container active">
+          <h2>Welcome Back! 👋</h2>
+          <p>Log in to your account to view orders and checkout faster</p>
+
+          <form id="login-form" onsubmit="handleLogin(event)">
+            <div class="form-group">
+              <input type="text" placeholder="Username" id="loginUsername" required>
+            </div>
+            <div class="form-group">
+              <input type="password" placeholder="Password" id="loginPassword" required>
+            </div>
+            <button type="submit" class="form-btn">Login</button>
+            <div id="loginError" class="error-msg"></div>
+          </form>
+
+          <p class="form-toggle">Don't have an account? <a href="#" onclick="toggleForms()">Sign up</a></p>
+        </div>
+
+        <!-- Signup Form -->
+        <div id="signupForm" class="form-container">
+          <h2>Join MealKit 🎉</h2>
+          <p>Create an account to get started with delicious meal kits</p>
+
+          <form id="signup-form" onsubmit="handleSignup(event)">
+            <div class="form-group">
+              <input type="text" placeholder="Username" id="signupUsername" required>
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Email" id="signupEmail" required>
+            </div>
+            <div class="form-group">
+              <input type="password" placeholder="Password (at least 6 characters)" id="signupPassword" required>
+            </div>
+            <div class="form-group">
+              <input type="password" placeholder="Confirm Password" id="confirmPassword" required>
+            </div>
+            <button type="submit" class="form-btn">Sign Up</button>
+            <div id="signupError" class="error-msg"></div>
+          </form>
+
+          <p class="form-toggle">Already have an account? <a href="#" onclick="toggleForms()">Login</a></p>
+        </div>
+      </div>
+
+      <div class="auth-info">
+        <h3>Why Sign Up?</h3>
+        <ul>
+          <li>✨ Save your favorite meal kits</li>
+          <li>📦 Track your orders in real-time</li>
+          <li>🚚 Faster checkout</li>
+          <li>💰 Exclusive member offers</li>
+          <li>🔔 Get notified about new meals</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <script src="auth.js"></script>
+</body>
+</html>

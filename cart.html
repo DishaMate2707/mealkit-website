@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart | MealKit</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="navbar-logo">
+        <span class="logo-emoji">🍱</span>
+        <span class="logo-text">MealKit</span>
+      </div>
+      <ul class="navbar-menu">
+        <li><a href="/" class="nav-link">Home</a></li>
+        <li><a href="/#meals" class="nav-link">Meals</a></li>
+        <li><a href="/cart" class="nav-link active">Cart <span class="cart-count">0</span></a></li>
+        <li><a href="/orders" class="nav-link">Orders</a></li>
+        <li><a href="#" id="authBtn" class="nav-link auth-btn">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Cart Section -->
+  <section class="cart-section">
+    <div class="container">
+      <h1 class="page-title">Your Shopping Cart</h1>
+
+      <div class="cart-container">
+        <!-- Cart Items -->
+        <div class="cart-items" id="cartItems">
+          <!-- Cart items will be loaded here -->
+        </div>
+
+        <!-- Cart Summary -->
+        <div class="cart-summary">
+          <h2>Order Summary</h2>
+          <div class="summary-row">
+            <span>Subtotal:</span>
+            <span id="subtotal">₹0</span>
+          </div>
+          <div class="summary-row">
+            <span>Delivery:</span>
+            <span id="delivery">₹0</span>
+          </div>
+          <div class="summary-row tax">
+            <span>Tax (18%):</span>
+            <span id="tax">₹0</span>
+          </div>
+          <div class="summary-row total">
+            <span>Total:</span>
+            <span id="total">₹0</span>
+          </div>
+
+          <div class="checkout-section">
+            <h3>Delivery Address</h3>
+            <form id="addressForm">
+              <input type="text" placeholder="Street Address" id="street" required>
+              <input type="text" placeholder="City" id="city" required>
+              <input type="text" placeholder="State" id="state" required>
+              <input type="text" placeholder="ZIP Code" id="zipCode" required>
+            </form>
+          </div>
+
+          <button class="checkout-btn" id="checkoutBtn" onclick="checkout()">Proceed to Checkout</button>
+          <a href="/#meals" class="continue-shopping">Continue Shopping</a>
+        </div>
+      </div>
+
+      <!-- Empty Cart Message -->
+      <div id="emptyCart" class="empty-cart" style="display: none;">
+        <div class="empty-cart-content">
+          <span class="empty-icon">🛒</span>
+          <h2>Your cart is empty</h2>
+          <p>Add some delicious meal kits to get started!</p>
+          <a href="/#meals" class="cta-button">Browse Meals</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>&copy; 2024 MealKit. All rights reserved. | Made with ❤️</p>
+    </div>
+  </footer>
+
+  <script src="/js/cart.js"></script>
+</body>
+</html>
